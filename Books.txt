@@ -1,0 +1,4 @@
+101,Atomic Habit,Yes,None
+102,Python Basics,Yes,None
+103,The Personal Mba,Yes,None
+104,The Art Of Being Alone,Yes,None
